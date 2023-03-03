@@ -1,5 +1,7 @@
 `In de testfase controleer je of jouw squad page voldoet aan standaarden. Jouw team kiest daarna het beste, mooiste of meest originele ontwerp en deze presenteren jullie aan de squad`
 
+## Testen
+
 Op woensdag hebben wij even bij elkaar gezeten in ons groepje, daar hebben wij elkaars werk gepresenteerd aan elkaar. Daarbij hebben wij ook sterren uitgedeeld en 1 squad-page gekozen om op de vrijdag te presenteren. 
 
 Aan de gekozen squad-page hebben we nog wat verbeterd, zo heb ik gewerkt aan de style van de website. Verder heb ik ook nog wat issues verwerkt van mijn eigen squad-page. 
