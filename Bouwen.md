@@ -2,9 +2,9 @@
 
 
 ### Index.ejs (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/views/index.ejs)
-![image](https://user-images.githubusercontent.com/112861069/222793255-4e510798-3ac4-499c-8dd6-cddc3c2f6727.png)
-![image](https://user-images.githubusercontent.com/112861069/222793287-605c08a9-5c40-4341-9484-c99e0679fdfb.png)
 
+<img src="https://user-images.githubusercontent.com/112861069/222793255-4e510798-3ac4-499c-8dd6-cddc3c2f6727.png" width="auto" height="450">
+<img src="https://user-images.githubusercontent.com/112861069/222793287-605c08a9-5c40-4341-9484-c99e0679fdfb.png" width="auto" height="450">
 
 ### CSS (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/public/style.css)
 ![image](https://user-images.githubusercontent.com/112861069/222793452-61a1a63d-b252-4df3-abe7-fc9bbc3eb168.png)
