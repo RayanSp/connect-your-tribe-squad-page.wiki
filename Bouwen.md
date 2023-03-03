@@ -1,17 +1,22 @@
 `In de bouwfase werken alle teamleden een ander idee uit met Node en JSON`
 
 
-### Index.ejs (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/views/index.ejs)
+### Index.ejs 
+https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/views/index.ejs
 
 <img src="https://user-images.githubusercontent.com/112861069/222793255-4e510798-3ac4-499c-8dd6-cddc3c2f6727.png" width="500" height="auto">
 <img src="https://user-images.githubusercontent.com/112861069/222793287-605c08a9-5c40-4341-9484-c99e0679fdfb.png" width="500" height="auto">
 
-### CSS (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/public/style.css)
+### CSS 
+https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/public/style.css
+
 <img src="https://user-images.githubusercontent.com/112861069/222793452-61a1a63d-b252-4df3-abe7-fc9bbc3eb168.png" width="500" height="auto">
 <img src="https://user-images.githubusercontent.com/112861069/222793512-5a34e911-3597-4eff-b3c0-f477bce4f986.png" width="auto" height="450">
 
 
 ### JS
+https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/index.js
+
 <img src="https://user-images.githubusercontent.com/112861069/222793650-e725c986-b20d-4e9d-a353-ce78ea0974f3.png" width="600" height="auto">
 
 
