@@ -12,14 +12,16 @@
 
 
 ### JS
-<img src="https://user-images.githubusercontent.com/112861069/222793650-e725c986-b20d-4e9d-a353-ce78ea0974f3.png" width="auto" height="450">
+<img src="https://user-images.githubusercontent.com/112861069/222793650-e725c986-b20d-4e9d-a353-ce78ea0974f3.png" width="600" height="auto">
 
 
 
 ### Resultaat na het bouwen
-<img src="https://user-images.githubusercontent.com/112861069/222793772-4bcb081f-82e1-4451-ab83-f82942217502.png" width="600" height="auto">
-<img src="https://user-images.githubusercontent.com/112861069/222793834-bb457769-c50e-4e25-b1c5-a7def3db2f70.png" width="600" height="auto">
-<img src="https://user-images.githubusercontent.com/112861069/222794322-e3df8cf6-ccfb-4375-997b-01aff2fe813f.png" width="auto" height="450">
+<img src="https://user-images.githubusercontent.com/112861069/222793772-4bcb081f-82e1-4451-ab83-f82942217502.png" width="800" height="auto">
+
+<img src="https://user-images.githubusercontent.com/112861069/222793834-bb457769-c50e-4e25-b1c5-a7def3db2f70.png" width="800" height="auto">
+
+<img src="https://user-images.githubusercontent.com/112861069/222794322-e3df8cf6-ccfb-4375-997b-01aff2fe813f.png" width="200" height="auto">
 
 
 
