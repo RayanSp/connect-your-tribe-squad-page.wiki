@@ -3,7 +3,7 @@
 
 ### Index.ejs (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/views/index.ejs)
 
-<img src="https://user-images.githubusercontent.com/112861069/222793255-4e510798-3ac4-499c-8dd6-cddc3c2f6727.png" width="auto" height="450">
+<img src="https://user-images.githubusercontent.com/112861069/222793255-4e510798-3ac4-499c-8dd6-cddc3c2f6727.png" width="600" height="auto">
 <img src="https://user-images.githubusercontent.com/112861069/222793287-605c08a9-5c40-4341-9484-c99e0679fdfb.png" width="500" height="auto">
 
 ### CSS (https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/public/style.css)
@@ -17,8 +17,8 @@
 
 
 ### Resultaat na het bouwen
-<img src="https://user-images.githubusercontent.com/112861069/222793772-4bcb081f-82e1-4451-ab83-f82942217502.png" width="auto" height="450">
-<img src="https://user-images.githubusercontent.com/112861069/222793834-bb457769-c50e-4e25-b1c5-a7def3db2f70.png" width="auto" height="450">
+<img src="https://user-images.githubusercontent.com/112861069/222793772-4bcb081f-82e1-4451-ab83-f82942217502.png" width="600" height="auto">
+<img src="https://user-images.githubusercontent.com/112861069/222793834-bb457769-c50e-4e25-b1c5-a7def3db2f70.png" width="600" height="auto">
 <img src="https://user-images.githubusercontent.com/112861069/222794322-e3df8cf6-ccfb-4375-997b-01aff2fe813f.png" width="auto" height="450">
 
 
