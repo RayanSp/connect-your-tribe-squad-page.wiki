@@ -34,7 +34,7 @@ Het bouwen ging redelijk soepel, na de uitleg over API's was het implementeren h
 
 Tijdens het bouwen heb ik ook comments geplaatst, deze comments leggen uit wat de regel(s) code inhouden.
  
-<img width="932" alt="Schermafbeelding 2023-03-07 om 09 53 09" src="https://user-images.githubusercontent.com/112861069/223370888-1ddc14a3-409a-417c-bcc8-884f6df05868.png">
+<img width="700" hight="auto" alt="Schermafbeelding 2023-03-07 om 09 53 09" src="https://user-images.githubusercontent.com/112861069/223370888-1ddc14a3-409a-417c-bcc8-884f6df05868.png">
 
 <img width="700" alt="Schermafbeelding 2023-03-07 om 09 43 14" src="https://user-images.githubusercontent.com/112861069/223370954-c4eb2a46-052c-44e6-a758-b880823e11a2.png">
 
