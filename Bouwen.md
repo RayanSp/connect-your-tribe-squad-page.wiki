@@ -30,7 +30,11 @@ https://github.com/RayanSp/connect-your-tribe-squad-page/blob/main/index.js
 
 
 
-Het bouwen ging redelijk soepel, na de uitleg over API's was het implementeren hiervan ook niet meer hogere wiskunde. Mijn obstakel zat hem wel bij de filter die ik heb gebouwd. Het filteren op voor- en achternaam was makkelijk, door de API's die je ervoor kon gebruiken. Maar om te filteren op huisdieren en dat ook nog eens te doen met checkboxen was best moeilijk. 
+Het bouwen ging redelijk soepel, na de uitleg over API's was het implementeren hiervan ook niet meer hogere wiskunde. Mijn obstakel zat hem wel bij de filter die ik heb gebouwd. 
+
+## Filteren
+
+Het filteren op voor- en achternaam was makkelijk, door de API's die je ervoor kon gebruiken. Maar om te filteren op huisdieren en dat ook nog eens te doen met checkboxen was best moeilijk. 
 
 ## Comments 
 
